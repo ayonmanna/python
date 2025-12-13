@@ -1,0 +1,13 @@
+l1=[1,3]
+l2=[2,4]
+l3=l1+l2
+l3.sort()
+print(l3)
+if(len(l3)%2==0):
+    s=len(l3)//2
+    re=l3[s]+l3[s-1]
+    av=re/2
+else:
+    s=len(l3)//2 
+    av=l3[s]
+print(av)       

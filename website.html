@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Forecast</title>
+  <style>
+    /* Basic Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Container */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+    .container {
+      width: 400px;
+      background-color: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      align-items: center;
+      background-color: #333;
+      color: white;
+      padding: 10px;
+    }
+    .header h1 {
+      font-size: 20px;
+      font-weight: bold;
+      margin-left: 10px;
+      flex-grow: 1;
+    }
+    .header .search-icon {
+      font-size: 20px;
+    }
+
+    /* Title Section */
+    .title-section {
+      background-color: #00796b;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    .title-section h2 {
+      font-size: 18px;
+    }
+    .search-box {
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+    .search-box input[type="text"] {
+      width: 80%;
+      padding: 8px;
+      font-size: 14px;
+      border-radius: 4px;
+      border: none;
+      outline: none;
+    }
+    .search-box button {
+      background-color: white;
+      border: none;
+      cursor: pointer;
+      font-size: 14px;
+      margin-left: -30px;
+      color: #00796b;
+    }
+
+    /* Tabs */
+    .tabs {
+      display: flex;
+      background-color: #e0e0e0;
+      justify-content: space-around;
+      padding: 10px 0;
+    }
+    .tabs div {
+      font-size: 14px;
+      color: #333;
+    }
+
+    /* Sub-tabs */
+    .sub-tabs {
+      display: flex;
+      background-color: #fff;
+      justify-content: space-around;
+      padding: 10px 0;
+      border-bottom: 1px solid #ddd;
+    }
+    .sub-tabs div {
+      font-size: 14px;
+      color: #333;
+    }
+    .sub-tabs .active {
+      color: blue;
+      font-weight: bold;
+    }
+
+    /* Weather Info */
+    .weather-info {
+      background-color: #e0f7fa;
+      padding: 15px;
+      border: 1px solid #ddd;
+      margin: 15px;
+      border-radius: 8px;
+    }
+    .weather-info .currently {
+      font-size: 16px;
+      margin-bottom: 5px;
+    }
+    .weather-info .station-info {
+      font-size: 14px;
+      color: #666;
+    }
+    .weather-info .more-info {
+      font-size: 14px;
+      color: blue;
+      text-decoration: underline;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    /* Forecast Title */
+    .forecast-title {
+      text-align: left;
+      padding: 15px;
+      font-size: 16px;
+      color: #00796b;
+      font-weight: bold;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <h1>timeanddate</h1>
+      <span class="search-icon">🔍</span>
+    </div>
+
+    <!-- Title Section -->
+    <div class="title-section">
+      <h2>Howrah 14 Day Extended Forecast</h2>
+      <div class="search-box">
+        <input type="text" placeholder="Search for city or place...">
+        <button>🔍</button>
+      </div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <div>Time</div>
+      <div>Weather</div>
+      <div>Time Zone</div>
+      <div>DST</div>
+      <div>Sun & Moon</div>
+    </div>
+
+    <!-- Sub-tabs -->
+    <div class="sub-tabs">
+      <div>Today</div>
+      <div>Hourly</div>
+      <div class="active">14 Days</div>
+      <div>Past</div>
+      <div>Climate</div>
+    </div>
+
+    <!-- Weather Info -->
+    <div class="weather-info">
+      <div class="currently">Currently: 28 °C. Haze.</div>
+      <div class="station-info">(Weather station: Calcutta / Dum Dum, India)</div>
+      <div class="more-info">See more current weather ➔</div>
+    </div>
+
+    <!-- Forecast Title -->
+    <div class="forecast-title">
+      Howrah Extended Forecast with high and low temperatures
+    </div>
+  </div>
+</body>
+</html>
